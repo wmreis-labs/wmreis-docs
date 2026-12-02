@@ -82,6 +82,7 @@ nav:
           - Apuração dos impostos dos imóveis: mudancas/adr/2026-11-21-apuracao-impostos-imoveis.md
           - Chave de serviço: mudancas/adr/2026-11-25-chave-de-servico.md
           - Agente que aprende (ATO): mudancas/adr/2026-11-30-agente-que-aprende.md
+          - Ferramenta nativa do agente (ATO): mudancas/adr/2026-12-02-ferramenta-nativa-do-agente.md
       - PRDs:
           - mudancas/prd/index.md
           - Impostos dos imóveis por sócio: mudancas/prd/2026-11-21-impostos-imoveis-socios.md
