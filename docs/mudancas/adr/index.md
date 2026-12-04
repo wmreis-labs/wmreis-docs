@@ -4,6 +4,7 @@ Decisão que o backend e pelo menos um front precisam obedecer juntos.
 
 | Data | Decisão | Status |
 | --- | --- | --- |
+| 2026-12-02 | [O agente do ATO chama ferramentas pelo protocolo do modelo e não faz conta de data](2026-12-02-ferramenta-nativa-do-agente.md) | Aceita |
 | 2026-11-30 | [O agente do ATO pergunta até entender e aprende com a equipe](2026-11-30-agente-que-aprende.md) | Aceita |
 | 2026-11-25 | [Chave de serviço emitida pelo admin](2026-11-25-chave-de-servico.md) | Aceita |
 | 2026-11-21 | [Apuração dos impostos dos imóveis por sócio](2026-11-21-apuracao-impostos-imoveis.md) | Aberta |
