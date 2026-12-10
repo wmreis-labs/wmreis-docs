@@ -1,6 +1,7 @@
 # ADR: admin é a interface e o extrato entra por arquivo
 
 **Status:** aceita em 2026-09-27. Cartão, as duas contas Inter e o upload como porta da fase 1 estão em [Fase 1 do caixa](2026-09-27-fase-1-caixa.md).
+**Substituída em parte em 2026-12-10 por [Caixa pela Pluggy](2026-12-10-caixa-pela-pluggy.md):** Open Finance entra pelo Meu Pluggy, e o Drive e o Gmail deixam de ser portas do extrato. O admin continua sendo a interface.
 
 ## Contexto
 
