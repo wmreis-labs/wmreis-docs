@@ -4,6 +4,7 @@ Decisão que o backend e pelo menos um front precisam obedecer juntos.
 
 | Data | Decisão | Status |
 | --- | --- | --- |
+| 2026-12-16 | [O sistema se registra no deploy e o admin só organiza](2026-12-16-cadastro-de-sistemas.md) | Aceita |
 | 2026-12-10 | [Caixa recebe o histórico do v7 e se mantém pela Pluggy](2026-12-10-caixa-pela-pluggy.md) | Aceita |
 | 2026-12-02 | [O agente do ATO chama ferramentas pelo protocolo do modelo e não faz conta de data](2026-12-02-ferramenta-nativa-do-agente.md) | Aceita |
 | 2026-11-30 | [O agente do ATO pergunta até entender e aprende com a equipe](2026-11-30-agente-que-aprende.md) | Aceita |
