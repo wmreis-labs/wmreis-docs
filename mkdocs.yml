@@ -85,6 +85,7 @@ nav:
           - Ferramenta nativa do agente (ATO): mudancas/adr/2026-12-02-ferramenta-nativa-do-agente.md
           - Caixa pela Pluggy: mudancas/adr/2026-12-10-caixa-pela-pluggy.md
           - Cadastro de sistemas: mudancas/adr/2026-12-16-cadastro-de-sistemas.md
+          - Plano de reserva: mudancas/adr/2026-12-18-plano-de-reserva.md
       - PRDs:
           - mudancas/prd/index.md
           - Impostos dos imóveis por sócio: mudancas/prd/2026-11-21-impostos-imoveis-socios.md
