@@ -86,8 +86,10 @@ nav:
           - Caixa pela Pluggy: mudancas/adr/2026-12-10-caixa-pela-pluggy.md
           - Cadastro de sistemas: mudancas/adr/2026-12-16-cadastro-de-sistemas.md
           - Plano de reserva: mudancas/adr/2026-12-18-plano-de-reserva.md
+          - Suíte Testto: mudancas/adr/2026-12-19-suite-testto-produtos-e-portal.md
       - PRDs:
           - mudancas/prd/index.md
+          - Suíte Testto: mudancas/prd/2026-12-19-suite-testto.md
           - Impostos dos imóveis por sócio: mudancas/prd/2026-11-21-impostos-imoveis-socios.md
           - Testto Pay: mudancas/prd/2026-11-21-testto-pay.md
           - Emitto, emissor fiscal: mudancas/prd/2026-11-20-emitto-emissor-fiscal.md
