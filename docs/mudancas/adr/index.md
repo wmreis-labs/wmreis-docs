@@ -4,6 +4,7 @@ Decisão que o backend e pelo menos um front precisam obedecer juntos.
 
 | Data | Decisão | Status |
 | --- | --- | --- |
+| 2026-12-19 | [Suíte Testto: produto instalável por empresa e portal com conta Testto](2026-12-19-suite-testto-produtos-e-portal.md) | Aberta |
 | 2026-12-18 | [Plano de reserva pelo saldo informado e pelos aportes do extrato](2026-12-18-plano-de-reserva.md) | Aceita |
 | 2026-12-16 | [O sistema se registra no deploy e o admin só organiza](2026-12-16-cadastro-de-sistemas.md) | Aceita |
 | 2026-12-10 | [Caixa recebe o histórico do v7 e se mantém pela Pluggy](2026-12-10-caixa-pela-pluggy.md) | Aceita |
