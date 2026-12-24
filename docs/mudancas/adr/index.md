@@ -16,6 +16,8 @@ Decisão que o backend e pelo menos um front precisam obedecer juntos.
 | 2026-11-20 | [Emissor fiscal próprio](2026-11-20-emissor-fiscal-proprio.md) | Aberta |
 | 2026-11-19 | [Cobrança de reserva por link do PagBank](2026-11-19-cobranca-reserva-pagbank.md) | Substituída |
 | 2026-11-18 | [Autenticação e autorização dos fronts](2026-11-18-autenticacao-dos-fronts.md) | Aberta |
+| 2026-11-17 | [Tenant em toda tabela e em toda busca](2026-11-17-tenant-em-toda-leitura.md) | Aceita |
+| 2026-11-02 | [Pedido conversacional do Zé Salgados](2026-11-02-pedido-conversacional-zesalgados.md) | Aceita |
 | 2026-09-27 | [Domínio cashbook](2026-09-27-dominio-cashbook.md) | Aceita |
 | 2026-09-27 | [Livros PF e PJ](2026-09-27-livros-pf-pj.md) | Substituída |
 | 2026-09-27 | [Admin é a interface e o extrato entra por arquivo](2026-09-27-admin-e-ingestao.md) | Substituída em parte |
